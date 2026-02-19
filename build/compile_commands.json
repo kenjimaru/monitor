@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Personal/Code/monitor/build/discipline_autogen/include -g -std=gnu++26 -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Wshadow -Wnull-dereference -o CMakeFiles\\discipline.dir\\discipline_autogen\\mocs_compilation.cpp.obj -c C:\\Personal\\Code\\monitor\\build\\discipline_autogen\\mocs_compilation.cpp",
+  "file": "C:/Personal/Code/monitor/build/discipline_autogen/mocs_compilation.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline.dir/discipline_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Personal/Code/monitor/build/discipline_autogen/include -g -std=gnu++26 -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Wshadow -Wnull-dereference -o CMakeFiles\\discipline.dir\\src\\main.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\main.cpp",
+  "file": "C:/Personal/Code/monitor/src/main.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Personal/Code/monitor/build/discipline_autogen/include -g -std=gnu++26 -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Wshadow -Wnull-dereference -o CMakeFiles\\discipline.dir\\src\\core\\storage.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\core\\storage.cpp",
+  "file": "C:/Personal/Code/monitor/src/core/storage.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline.dir/src/core/storage.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Personal/Code/monitor/build/discipline_autogen/include -g -std=gnu++26 -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Wshadow -Wnull-dereference -o CMakeFiles\\discipline.dir\\src\\core\\scoring.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\core\\scoring.cpp",
+  "file": "C:/Personal/Code/monitor/src/core/scoring.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline.dir/src/core/scoring.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/Personal/Code/monitor/build/discipline_autogen/include -g -std=gnu++26 -Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Wshadow -Wnull-dereference -o CMakeFiles\\discipline.dir\\src\\core\\WeekScoring.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\core\\WeekScoring.cpp",
+  "file": "C:/Personal/Code/monitor/src/core/WeekScoring.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline.dir/src/core/WeekScoring.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -IC:/Personal/Code/monitor/src -isystem C:/Personal/Code/monitor/build/discipline_gui_autogen/include -isystem C:/msys64/mingw64/include/qt6/QtWidgets -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/mingw64/include/qt6/QtGui -g -std=gnu++26 -o CMakeFiles\\discipline_gui.dir\\discipline_gui_autogen\\mocs_compilation.cpp.obj -c C:\\Personal\\Code\\monitor\\build\\discipline_gui_autogen\\mocs_compilation.cpp",
+  "file": "C:/Personal/Code/monitor/build/discipline_gui_autogen/mocs_compilation.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir/discipline_gui_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -IC:/Personal/Code/monitor/src -isystem C:/Personal/Code/monitor/build/discipline_gui_autogen/include -isystem C:/msys64/mingw64/include/qt6/QtWidgets -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/mingw64/include/qt6/QtGui -g -std=gnu++26 -o CMakeFiles\\discipline_gui.dir\\src\\gui\\main_gui.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\gui\\main_gui.cpp",
+  "file": "C:/Personal/Code/monitor/src/gui/main_gui.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir/src/gui/main_gui.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -IC:/Personal/Code/monitor/src -isystem C:/Personal/Code/monitor/build/discipline_gui_autogen/include -isystem C:/msys64/mingw64/include/qt6/QtWidgets -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/mingw64/include/qt6/QtGui -g -std=gnu++26 -o CMakeFiles\\discipline_gui.dir\\src\\gui\\MainWindow.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\gui\\MainWindow.cpp",
+  "file": "C:/Personal/Code/monitor/src/gui/MainWindow.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir/src/gui/MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -IC:/Personal/Code/monitor/src -isystem C:/Personal/Code/monitor/build/discipline_gui_autogen/include -isystem C:/msys64/mingw64/include/qt6/QtWidgets -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/mingw64/include/qt6/QtGui -g -std=gnu++26 -o CMakeFiles\\discipline_gui.dir\\src\\core\\storage.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\core\\storage.cpp",
+  "file": "C:/Personal/Code/monitor/src/core/storage.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir/src/core/storage.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -IC:/Personal/Code/monitor/src -isystem C:/Personal/Code/monitor/build/discipline_gui_autogen/include -isystem C:/msys64/mingw64/include/qt6/QtWidgets -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/mingw64/include/qt6/QtGui -g -std=gnu++26 -o CMakeFiles\\discipline_gui.dir\\src\\core\\scoring.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\core\\scoring.cpp",
+  "file": "C:/Personal/Code/monitor/src/core/scoring.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir/src/core/scoring.cpp.obj"
+},
+{
+  "directory": "C:/Personal/Code/monitor/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 -IC:/Personal/Code/monitor/src -isystem C:/Personal/Code/monitor/build/discipline_gui_autogen/include -isystem C:/msys64/mingw64/include/qt6/QtWidgets -isystem C:/msys64/mingw64/include/qt6 -isystem C:/msys64/mingw64/include/qt6/QtCore -isystem C:/msys64/mingw64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/mingw64/include/qt6/QtGui -g -std=gnu++26 -o CMakeFiles\\discipline_gui.dir\\src\\core\\WeekScoring.cpp.obj -c C:\\Personal\\Code\\monitor\\src\\core\\WeekScoring.cpp",
+  "file": "C:/Personal/Code/monitor/src/core/WeekScoring.cpp",
+  "output": "C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir/src/core/WeekScoring.cpp.obj"
+}
+]
