@@ -1,8 +1,0 @@
-C:/Personal/Code/monitor/build/CMakeFiles/discipline.dir
-C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui.dir
-C:/Personal/Code/monitor/build/CMakeFiles/edit_cache.dir
-C:/Personal/Code/monitor/build/CMakeFiles/rebuild_cache.dir
-C:/Personal/Code/monitor/build/CMakeFiles/discipline_autogen_timestamp_deps.dir
-C:/Personal/Code/monitor/build/CMakeFiles/discipline_autogen.dir
-C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui_autogen_timestamp_deps.dir
-C:/Personal/Code/monitor/build/CMakeFiles/discipline_gui_autogen.dir

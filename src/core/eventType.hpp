@@ -18,6 +18,8 @@ enum class eventType {
     bed_in,
     wake,
     one_time,
+    shower,
+    laundry,
 };
 
 inline std::string to_string(eventType t) {
@@ -37,6 +39,8 @@ inline std::string to_string(eventType t) {
         case eventType::bed_in:          return "BED_IN";
         case eventType::wake:            return "WAKE";
         case eventType::one_time:        return "ONE_TIME";
+        case eventType::shower:          return "SHOWER";
+        case eventType::laundry:         return "LAUNDRY";
     }
     return "UNKNOWN";
 }
@@ -57,5 +61,7 @@ inline std::optional<eventType> parse_event_type(const std::string& s) {
     if (s == "BED_IN")          return eventType::bed_in;
     if (s == "WAKE")            return eventType::wake;
     if (s == "ONE_TIME")        return eventType::one_time;
+    if (s == "SHOWER")          return eventType::shower;
+    if (s == "LAUNDRY")         return eventType::laundry;
     return std::nullopt;
 }

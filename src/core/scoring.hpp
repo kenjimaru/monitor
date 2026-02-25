@@ -1,5 +1,5 @@
 #pragma once
-#include "Event.hpp"
+#include "event.hpp"
 #include "ScoreConfig.hpp"
 #include <vector>
 #include <string>
@@ -24,6 +24,10 @@ struct TodayResult {
   int water_dorm_count = 0;
 
   int reading_minutes = 0;
+
+  // chores
+  int shower_count = 0;
+  int laundry_count = 0;
 
   // sleep
   bool has_bedtime = false;

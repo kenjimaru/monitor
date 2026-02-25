@@ -63,16 +63,3 @@ desktop.ini
 *.tmp
 *~
 
-# =========================
-# Local data
-# =========================
-data/
-*.db
-*.sqlite
-*.sqlite3
-*.json
-*.csv
-*.xml
-log
-logs/
-*.log

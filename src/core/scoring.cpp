@@ -62,6 +62,9 @@ TodayResult compute_day(const std::vector<event>& events,
   double dorm_liters_so_far = 0.0;
   double earliest_deep_hour = 100.0;
 
+  bool shower_counted = false;
+  bool laundry_counted = false;
+
   for (const auto& e : events) {
     const std::string d = date_part(e.timestamp);
     const bool belongs =
@@ -162,6 +165,26 @@ TodayResult compute_day(const std::vector<event>& events,
 
       case eventType::one_time: {
         r.score += e.one_time_amount;
+        break;
+      }
+
+      case eventType::shower: {
+        r.shower_count += 1;
+        // Cap to 1/day to avoid point spam, but keep raw count for display.
+        if (!shower_counted) {
+          r.score += cfg.shower_points;
+          shower_counted = true;
+        }
+        break;
+      }
+
+      case eventType::laundry: {
+        r.laundry_count += 1;
+        // Cap to 1/day to avoid point spam, but keep raw count for display.
+        if (!laundry_counted) {
+          r.score += cfg.laundry_points;
+          laundry_counted = true;
+        }
         break;
       }
     }

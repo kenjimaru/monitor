@@ -1,5 +1,5 @@
 #pragma once
-#include "Event.hpp"
+#include "event.hpp"
 #include "ScoreConfig.hpp"
 #include <string>
 #include <vector>

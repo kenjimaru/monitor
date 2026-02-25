@@ -26,4 +26,9 @@ struct ScoreConfig {
   double gym_weekly_max_points = 18.0;
 
   double reading_points_per_hour = 1.2;
+
+  // hygiene / chores (count-based, per event)
+  // Intended: small positive reinforcement for baseline self-care.
+  double shower_points = 2.0;
+  double laundry_points = 3.0;
 };

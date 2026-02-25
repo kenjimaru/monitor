@@ -1,6 +1,0 @@
-set(__QT_DEPLOY_TARGET_discipline_FILE C:/Personal/Code/monitor/build/discipline.exe)
-set(__QT_DEPLOY_TARGET_discipline_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_discipline_RUNTIME_DLLS )
-set(__QT_DEPLOY_TARGET_discipline_gui_FILE C:/Personal/Code/monitor/build/discipline_gui.exe)
-set(__QT_DEPLOY_TARGET_discipline_gui_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_discipline_gui_RUNTIME_DLLS C:/msys64/mingw64/bin/Qt6Widgets.dll;C:/msys64/mingw64/bin/Qt6Gui.dll;C:/msys64/mingw64/bin/Qt6Core.dll)
